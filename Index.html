@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>World Travel Guide</title>
+
+  <style>
+    * {
+      font-family: Arial, sans-serif;
+    }
+
+    #message {
+      color: green;
+      font-weight: bold;
+      font-size: 20px;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 100%;
+    }
+
+    td, th {
+      border: 1px solid #dddddd;
+      text-align: left;
+      padding: 8px;
+    }
+
+    tr:nth-child(even) {
+      background-color: #dddddd;
+    }
+
+    img {
+      max-width: 100%;
+      width: 300px;
+      height: auto;
+      border: 0;
+    }
+  </style>
+</head>
+
+<body>
+
+  <img src="images/earth.jpg" alt="Earth Image">
+  <img src="images/europe.jpg" alt="Europe Map Image">
+  <img src="images/asia.png" alt="Asia Map Image">
+  <img src="images/northamerica.png" alt="North America Map Image">
+
+  <p id="message"></p>
+
+  <button onclick="showMessage()">Click Me</button>
+
+  <h1>World Destination Travel Guide</h1>
+
+  <nav>
+  <a href="france.html">France</a> |
+  <a href="japan.html">Japan</a> |
+  <a href="united_states.html">United States</a>
+  </nav>  
+
+  <p>
+    This page contains information about different countries
+    in the world and their beauties displayed so you can plan
+    your next trip
+  </p>
+
+  <h2>What will page each feature</h2>
+
+  <p>
+    Each page will feature popular landmarks located in
+    the country, as well as foods from that country and any
+    interesting facts that is neccesary to know when
+    visiting
+  </p>
+
+  <h2>Want to see more?</h2>
+
+  <p>To view more images and facts, as well as explore other countries:</p>
+
+  <a href="https://www.lonelyplanet.com/">Visit Lonely Planet</a>
+
+  <script>
+    function showMessage() {
+      document.getElementById("message").textContent =
+        "Thank you for clicking! You have now unlocked full potential of this site!";
+    }
+  </script>
+
+</body>
+</html>
